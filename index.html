@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pyramide – Besoins & Interventions (5 colonnes)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page">
+    <h1>Glisse chaque carte « <strong>besoin</strong> » ou « <strong>intervention</strong> » dans la bonne catégorie</h1>
+    <div class="controls">
+      <button id="shuffleBtn">🔀 Mélanger</button>
+      <button id="resetBtn" class="secondary">↺ Réinitialiser</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- BANQUE EN HAUT -->
+    <section class="bank" aria-label="Cartes à placer">
+      <h2>Cartes à placer</h2>
+      <div id="cards" class="cards" role="list"></div>
+      <div class="legend">Astuce : défile la banque si tu ne vois pas toutes les cartes. Feedback immédiat ✅/❌. Sur mobile, tu peux <em>taper une carte</em> puis <em>taper une colonne</em> pour la placer.</div>
+    </section>
+
+    <!-- 5 COLONNES -->
+    <section class="grid" aria-label="5 catégories">
+      <article class="col" data-cat="physio">
+        <div class="colhead"><h2>1. Physiologiques</h2></div>
+        <div class="drop" aria-label="Physiologiques"></div>
+      </article>
+      <article class="col" data-cat="securite">
+        <div class="colhead"><h2>2. Sécurité & protection</h2></div>
+        <div class="drop" aria-label="Sécurité & protection"></div>
+      </article>
+      <article class="col" data-cat="amour">
+        <div class="colhead"><h2>3. Amour & appartenance</h2></div>
+        <div class="drop" aria-label="Amour & appartenance"></div>
+      </article>
+      <article class="col" data-cat="estime">
+        <div class="colhead"><h2>4. Estime & compétence</h2></div>
+        <div class="drop" aria-label="Estime & compétence"></div>
+      </article>
+      <article class="col" data-cat="realisation">
+        <div class="colhead"><h2>5. Réalisation de soi</h2></div>
+        <div class="drop" aria-label="Réalisation de soi"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
